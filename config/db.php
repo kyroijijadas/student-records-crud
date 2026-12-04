@@ -1,6 +1,6 @@
 <?php
 // Shared database connection.
-$host = 'localhost';
+$host = 'db';
 $dbname = 'student_records';
 $user = 'root';
 $pass = 'rootpassword';
