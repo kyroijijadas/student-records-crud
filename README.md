@@ -6,11 +6,11 @@ A PHP/MySQL/JavaScript CRUD web app for creating, viewing, updating, and deletin
 
 | Team Member | Role | Feature / CRUD ownership | Branch |
 |---|---|---|---|
-| [Member 1 Name] | Setup and documentation | Database setup, sample data, and documentation | `feature/setup-docs` |
-| [Member 2 Name] | Create feature | Create student records | `feature/create` |
-| [Member 3 Name] | Read feature | List and search student records | `feature/read` |
-| [Member 4 Name] | Update feature | Update student records | `feature/update` |
-| [Member 5 Name] | Delete and styling | Delete student records and application styling | `feature/delete-style` |
+| [DINONG, JOSHUEL  M.] | Setup and documentation | Database setup, sample data, and documentation | `feature/setup-docs` |
+| [DEJAYCO, LESLIE MAE  E.] | Create feature | Create student records | `feature/create` |
+| [DELGRA, MARK DOMINIC  N.] | Read feature | List and search student records | `feature/read` |
+| [ESTORES, KATELYN SHERRELL  P.] | Update feature | Update student records | `feature/update` |
+| [EVANGELISTA, WILM AAROS  A.] | Delete and styling | Delete student records and application styling | `feature/delete-style` |
 
 ## Setup
 
