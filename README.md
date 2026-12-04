@@ -32,3 +32,19 @@ A PHP/MySQL/JavaScript CRUD web app for creating, viewing, updating, and deletin
 6. Open the application at [http://localhost:8083/student-records-crud/](http://localhost:8083/student-records-crud/).
 
 The shared PHP database connection in `config/db.php` defaults to MySQL on `localhost` with the `root` user and no password. Adjust those values if your local Docker MySQL configuration differs.
+
+# Student Records Manager
+
+A PHP/MySQL/JavaScript CRUD web app for creating, viewing, updating, and deleting student records.
+
+## Team
+
+| Team Member | Role | Feature / CRUD Ownership | Branch | Assigned PR Reviewer |
+| :--- | :--- | :--- | :--- | :--- |
+| DINONG, JOSHUEL M. | Team Leader / Setup & Documentation | Database setup, sample data, and documentation | `feature/setup-docs` | EVANGELISTA, WILM AAROS A. |
+| DEJAYCO, LESLIE MAE E. | Create Feature | Create student records | `feature/create` | DELGRA, MARK DOMINIC N. |
+| DELGRA, MARK DOMINIC N. | Read Feature | List and search student records | `feature/read` | ESTORES, KATELYN SHERRELL P. |
+| ESTORES, KATELYN SHERRELL P. | Update Feature | Update student records | `feature/update` | DEJAYCO, LESLIE MAE E. |
+| EVANGELISTA, WILM AAROS A. | Delete and Styling | Delete student records and application styling | `feature/delete` | DINONG, JOSHUEL M. |
+
+ 
