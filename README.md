@@ -33,8 +33,7 @@ A PHP/MySQL/JavaScript CRUD web app for creating, viewing, updating, and deletin
 
 The shared PHP database connection in `config/db.php` defaults to MySQL on `localhost` with the `root` user and no password. Adjust those values if your local Docker MySQL configuration differs.
 
-# Student Records Manager
-
+# Assigned PR reviewers
 A PHP/MySQL/JavaScript CRUD web app for creating, viewing, updating, and deleting student records.
 
 ## Team
