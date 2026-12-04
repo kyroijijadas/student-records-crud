@@ -1,7 +1,9 @@
 <?php
 // Shared database connection.
-$host = 'localhost';$dbname = 'student_records';
-$user = 'root';$pass = '';
+$host = 'localhost';
+$dbname = 'student_records';
+$user = 'root';
+$pass = 'rootpassword';
 
 header('Content-Type: application/json');
 
